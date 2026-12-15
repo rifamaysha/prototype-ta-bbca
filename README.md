@@ -3,7 +3,7 @@
 Tugas Akhir S1 Sains Data, Fakultas Informatika, Telkom University
 Rifa Mayshakori (103052300087) · Pembimbing: Dr. Putu Harry Gunawan, S.Si., M.Si., M.Sc.
 
-**Prototype:** https://PrototypeTARifaMayshakori.streamlit.app
+**Prototype:** https://prototypetarifamayshakori.streamlit.app
 
 ## Ringkasan
 
