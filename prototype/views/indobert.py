@@ -28,17 +28,48 @@ def sumber_model():
     return str(FOLDER_LOKAL) if (FOLDER_LOKAL / "config.json").exists() else None
 
 
+def _token():
+    try:
+        return st.secrets.get("HF_TOKEN")
+    except Exception:
+        return None
+
+
+def lokasi_model(sumber, token=None):
+    """Cari folder yang berisi config.json di repo Hugging Face (bisa di akar repo atau di subfolder).
+
+    Mengembalikan subfolder ("" bila di akar). Gagal dengan pesan jelas bila file model tidak lengkap.
+    """
+    if Path(sumber).exists():
+        return ""
+    from huggingface_hub import list_repo_files
+
+    berkas = list_repo_files(sumber, token=token)
+    konfig = [f for f in berkas if f.endswith("config.json") and not f.endswith("tokenizer_config.json")]
+    if not konfig:
+        raise RuntimeError(f"config.json tidak ditemukan di {sumber}. File yang ada: {', '.join(berkas)}")
+    sub = str(Path(konfig[0]).parent) if "/" in konfig[0] else ""
+    awal = f"{sub}/" if sub else ""
+    perlu_model = any(f in berkas for f in (awal + "model.safetensors", awal + "pytorch_model.bin"))
+    perlu_tok = any(f in berkas for f in (awal + "tokenizer.json", awal + "vocab.txt"))
+    if not (perlu_model and perlu_tok):
+        raise RuntimeError("File model belum lengkap (butuh model.safetensors/pytorch_model.bin dan "
+                           f"tokenizer.json/vocab.txt dalam folder yang sama). File yang ada: {', '.join(berkas)}")
+    return sub
+
+
 @st.cache_resource(show_spinner="Memuat IndoBERT (sekali saja)...")
 def muat_model(sumber):
     import torch
     from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-    try:
-        token = st.secrets.get("HF_TOKEN")
-    except Exception:
-        token = None
-    tok = AutoTokenizer.from_pretrained(sumber, token=token)
-    model = AutoModelForSequenceClassification.from_pretrained(sumber, token=token).eval()
+    token = _token()
+    sub = lokasi_model(sumber, token)
+    kw = {"token": token, **({"subfolder": sub} if sub else {})}
+    tok = AutoTokenizer.from_pretrained(sumber, **kw)
+    if len(tok) < 1000:  # tokenizer tanpa vocab akan memetakan semua kata ke [UNK]
+        raise RuntimeError("Tokenizer termuat tanpa kosakata; pastikan vocab.txt atau tokenizer.json ikut diunggah.")
+    model = AutoModelForSequenceClassification.from_pretrained(sumber, **kw).eval()
     torch.set_num_threads(2)
     return tok, model
 
