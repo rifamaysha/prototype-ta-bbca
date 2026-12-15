@@ -1,0 +1,49 @@
+[theme]
+base = "light"
+primaryColor = "#D7263D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FBF4F3"
+textColor = "#2B2B2B"
+font = "Poppins, sans-serif"
+headingFont = "Questrial, sans-serif"
+baseRadius = "0.75rem"
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-300-normal.woff2"
+weight = 300
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-500-normal.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/fonts/poppins-latin-700-normal.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Questrial"
+url = "app/static/fonts/questrial-latin-400-normal.woff2"
+weight = 400
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
