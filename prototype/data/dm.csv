@@ -1,0 +1,17 @@
+data,perbandingan,DM,p_value,signifikan,kesimpulan,T
+uji Jul-Des 2025,S2 vs S1 (efek sentimen tanpa IHSG),0.0316,0.9749,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S3 vs S1 (efek IHSG tanpa sentimen),-0.4437,0.658,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S4 vs S3 (efek sentimen setelah IHSG),0.5106,0.6105,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S4 vs S2 (efek IHSG setelah sentimen),0.1707,0.8647,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S1 vs RW (S1 vs random walk),0.0559,0.9555,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S2 vs RW (S2 vs random walk),0.0543,0.9568,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S3 vs RW (S3 vs random walk),0.0045,0.9964,Tidak,tidak berbeda signifikan,127
+uji Jul-Des 2025,S4 vs RW (S4 vs random walk),0.0617,0.9509,Tidak,tidak berbeda signifikan,127
+WFV 6 fold gabungan,S2 vs S1 (efek sentimen tanpa IHSG),-1.2943,0.196,Tidak,tidak berbeda signifikan,715
+WFV 6 fold gabungan,S3 vs S1 (efek IHSG tanpa sentimen),0.7687,0.4423,Tidak,tidak berbeda signifikan,715
+WFV 6 fold gabungan,S4 vs S3 (efek sentimen setelah IHSG),1.7267,0.0847,Tidak,tidak berbeda signifikan,715
+WFV 6 fold gabungan,S4 vs S2 (efek IHSG setelah sentimen),1.6721,0.0949,Tidak,tidak berbeda signifikan,715
+WFV 6 fold gabungan,S1 vs RW (S1 vs random walk),1.7897,0.0739,Tidak,tidak berbeda signifikan,715
+WFV 6 fold gabungan,S2 vs RW (S2 vs random walk),0.9871,0.3239,Tidak,tidak berbeda signifikan,715
+WFV 6 fold gabungan,S3 vs RW (S3 vs random walk),2.42,0.0158,Ya,Random walk lebih baik,715
+WFV 6 fold gabungan,S4 vs RW (S4 vs random walk),2.4673,0.0138,Ya,Random walk lebih baik,715

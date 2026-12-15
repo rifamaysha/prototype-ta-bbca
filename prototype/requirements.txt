@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+numpy
+plotly
+# IndoBERT (halaman "Coba IndoBERT"); torch versi CPU agar ringan di Streamlit Cloud
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers

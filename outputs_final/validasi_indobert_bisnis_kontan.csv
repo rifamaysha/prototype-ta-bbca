@@ -1,0 +1,7 @@
+cakupan,sumber,n,akurasi_sampel,akurasi_terbobot_populasi,f1_macro,cohen_kappa
+semua,bisnis,45,0.5111,0.502,0.521,0.2667
+semua,kontan,45,0.6222,0.5933,0.624,0.4333
+semua,bisnis+kontan,90,0.5667,0.5534,0.5728,0.35
+tanpa_kurs,bisnis,34,0.6471,0.6506,0.6554,0.4708
+tanpa_kurs,kontan,45,0.6222,0.5933,0.624,0.4333
+tanpa_kurs,bisnis+kontan,79,0.6329,0.6269,0.637,0.448

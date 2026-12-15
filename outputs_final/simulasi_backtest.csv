@@ -1,0 +1,6 @@
+hari_ke,error_model_%,error_naif_%,model_lebih_baik
+1,1.21,1.22,True
+2,1.53,1.53,False
+3,1.9,1.89,False
+4,2.25,2.18,False
+5,2.64,2.4,False

@@ -1,0 +1,9 @@
+ukuran,hari berita,hari tanpa berita,p,uji
+jumlah hari,1054.0,151.0,,
+rata-rata return %,0.0413,-0.0032,0.6857,Welch t
+median return %,0.0,0.0,0.6286,Mann-Whitney
+rata-rata |return| %,1.1001,0.8645,0.0029,Mann-Whitney
+simpangan baku return %,1.4935,1.2241,0.0065,Brown-Forsythe
+distribusi return,,,0.2985,Kolmogorov-Smirnov
+rentang high-low %,1.7891,1.6209,0.0353,Mann-Whitney
+volume abnormal (log),0.0189,-0.126,0.0007,Mann-Whitney
