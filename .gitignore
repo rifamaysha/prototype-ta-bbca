@@ -1,0 +1,17 @@
+# lingkungan Python
+.venv/
+__pycache__/
+*.pyc
+
+# data mentah yang tidak diunggah (hasil/ berisi isi lengkap artikel berita)
+hasil/
+scraped_berita_*.xlsx
+sampel_validasi_*.xlsx
+*.zip
+outputs_multisumber/
+
+# bobot model diunggah ke Hugging Face Hub, bukan GitHub
+indobert_bbca_sentiment/
+
+# rahasia Streamlit
+.streamlit/secrets.toml
